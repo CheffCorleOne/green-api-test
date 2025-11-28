@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREEN-API Тестовое задание</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GREEN-API Тестовое задание</h1>
+        
+        <!-- Поля для ввода параметров подключения -->
+        <div class="input-group">
+            <label for="idInstance">idInstance:</label>
+            <input type="text" id="idInstance" placeholder="Введите idInstance">
+        </div>
+        
+        <div class="input-group">
+            <label for="apiTokenInstance">apiTokenInstance:</label>
+            <input type="text" id="apiTokenInstance" placeholder="Введите apiTokenInstance">
+        </div>
+
+        <!-- Блок для методов API -->
+        <div class="methods-container">
+            <!-- Первая строка методов -->
+            <div class="method-row">
+                <div class="method-group">
+                    <label for="getSettingsPhone">Номер телефона:</label>
+                    <input type="text" id="getSettingsPhone" placeholder="77001234567">
+                    <button onclick="callGetSettings()">getSettings</button>
+                </div>
+                
+                <div class="method-group">
+                    <label for="sendMessagePhone">Номер телефона:</label>
+                    <input type="text" id="sendMessagePhone" placeholder="77001234567">
+                    <label for="sendMessageText">Текст сообщения:</label>
+                    <input type="text" id="sendMessageText" placeholder="Hello World">
+                    <button onclick="callSendMessage()">sendMessage</button>
+                </div>
+            </div>
+
+            <!-- Вторая строка методов -->
+            <div class="method-row">
+                <div class="method-group">
+                    <button onclick="callGetStateInstance()">getStateInstance</button>
+                </div>
+                
+                <div class="method-group">
+                    <label for="sendFilePhone">Номер телефона:</label>
+                    <input type="text" id="sendFilePhone" placeholder="77001234567">
+                    <label for="sendFileUrl">URL файла:</label>
+                    <input type="text" id="sendFileUrl" placeholder="https://example.com/file.jpg">
+                    <button onclick="callSendFileByUrl()">sendFileByUrl</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Поле для вывода результатов -->
+        <div class="result-group">
+            <label for="apiResponse">Ответ API:</label>
+            <textarea id="apiResponse" readonly placeholder="Здесь будет отображаться ответ от API..."></textarea>
+        </div>
+
+        <footer>
+            <p>GREEN API © 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
