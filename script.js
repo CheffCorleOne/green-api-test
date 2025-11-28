@@ -5,12 +5,14 @@ class GreenApiService {
     }
 
     // Формируем базовый URL для API запросов (ИСПРАВЛЕНО)
-    getBaseUrl(idInstance) {
-        // Для твоего idInstance 7105396798 используем 7105.api.green-api.com
-        // Берем первые 4 цифры из idInstance для поддомена
-        const subdomain = idInstance.toString().substring(0, 4);
-        return `https://${subdomain}.api.green-api.com`;
-    }
+getBaseUrl(idInstance) {
+    // Для твоего idInstance 7105396798 используем 7105.api.green-api.com
+    // Преобразуем в строку и берем первые 4 цифры
+    const idStr = idInstance.toString();
+    const subdomain = idStr.substring(0, 4);
+    console.log('Subdomain:', subdomain); // Должно быть "7105"
+    return `https://${subdomain}.api.green-api.com`;
+}
 
     // Общая функция для выполнения API запросов (ИСПРАВЛЕНО)
     async makeApiRequest(method, idInstance, apiTokenInstance, endpoint, body = null) {
