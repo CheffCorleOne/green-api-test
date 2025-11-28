@@ -6,7 +6,7 @@ class GreenApiService {
 
     // Формируем базовый URL для API запросов (ИСПРАВЛЕНО)
 getBaseUrl(idInstance) {
-    // Для твоего idInstance 7105396798 используем 7105.api.green-api.com
+    // Для нашего idInstance 7105396798 используем 7105.api.green-api.com
     // Преобразуем в строку и берем первые 4 цифры
     const idStr = idInstance.toString();
     const subdomain = idStr.substring(0, 4);
